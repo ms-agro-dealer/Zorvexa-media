@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zorvexa Media</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 70px;
+position:sticky;
+top:0;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+background:linear-gradient(45deg,#00f2ff,#ff00d4);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00f2ff;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:65px;
+max-width:900px;
+line-height:1.2;
+}
+
+.hero span{
+background:linear-gradient(45deg,#00f2ff,#ff00d4);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+color:#ddd;
+font-size:18px;
+max-width:600px;
+}
+
+.cta{
+margin-top:35px;
+padding:16px 45px;
+background:linear-gradient(45deg,#00f2ff,#ff00d4);
+border-radius:50px;
+text-decoration:none;
+color:black;
+font-weight:600;
+box-shadow:0 0 20px rgba(255,0,212,0.5);
+transition:0.3s;
+}
+
+.cta:hover{
+transform:scale(1.1);
+}
+
+/* SECTION */
+
+.section{
+padding:100px 70px;
+text-align:center;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:50px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(0,255,255,0.4);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#00f2ff;
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.portfolio div{
+background:rgba(255,255,255,0.08);
+height:180px;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#ccc;
+}
+
+/* PRICING */
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.price-card{
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+}
+
+.price{
+font-size:34px;
+margin:15px 0;
+color:#00f2ff;
+}
+
+/* CONTACT */
+
+.contact{
+max-width:600px;
+margin:auto;
+margin-top:40px;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+background:rgba(255,255,255,0.1);
+color:white;
+}
+
+button{
+margin-top:20px;
+padding:14px 35px;
+border:none;
+background:linear-gradient(45deg,#00f2ff,#ff00d4);
+border-radius:30px;
+color:black;
+font-weight:600;
+cursor:pointer;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+padding:15px 22px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+color:#aaa;
+margin-top:80px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Zorvexa</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#work">Work</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>We Turn <span>Creators</span> Into Viral Brands</h1>
+
+<p>Zorvexa helps creators grow faster with high-retention editing, viral strategies and powerful content systems.</p>
+
+<a class="cta" href="https://wa.me/917055995330">Start Your Growth</a>
+
+</section>
+
+<section class="section" id="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>YouTube Editing</h3>
+<p>High retention editing designed to increase watch time and engagement.</p>
+</div>
+
+<div class="card">
+<h3>Shorts & Reels</h3>
+<p>Viral short-form content designed to explode reach.</p>
+</div>
+
+<div class="card">
+<h3>Thumbnail Design</h3>
+<p>High CTR thumbnails that increase clicks dramatically.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="work">
+
+<h2>Our Work</h2>
+
+<div class="portfolio">
+
+<div>Client Project</div>
+<div>Client Project</div>
+<div>Client Project</div>
+
+</div>
+
+</section>
+
+<section class="section" id="pricing">
+
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+<h3>Starter</h3>
+<div class="price">₹20K</div>
+<p>4 Videos / Month</p>
+<p>Basic Editing</p>
+</div>
+
+<div class="price-card">
+<h3>Growth</h3>
+<div class="price">₹40K</div>
+<p>8 Videos / Month</p>
+<p>Shorts Included</p>
+</div>
+
+<div class="price-card">
+<h3>Pro</h3>
+<div class="price">₹80K</div>
+<p>Unlimited Editing</p>
+<p>Full Content System</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact Zorvexa</h2>
+
+<div class="contact">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Tell us about your project"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/917055995330">WhatsApp</a>
+
+<footer>
+
+© 2026 Zorvexa Media — All Rights Reserved
+
+</footer>
+
+</body>
+</html>
